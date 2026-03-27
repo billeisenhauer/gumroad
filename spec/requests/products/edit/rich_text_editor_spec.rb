@@ -509,7 +509,7 @@ describe("Product Edit Rich Text Editor", type: :system, js: true) do
 
       select_disclosure "Upload your files" do
         expect(page).to have_text("Embed media")
-        expect(page).to have_text("Computer files")
+        expect(page).to have_css("[role='menuitem'].flex", text: "Computer files")
         expect(page).to have_text("Dropbox files")
       end
 
